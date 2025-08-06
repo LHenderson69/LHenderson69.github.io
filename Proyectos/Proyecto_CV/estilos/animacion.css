@@ -1,0 +1,52 @@
+/* Efectos hover para imágenes */
+.image-option:hover {
+    transform: translateY(-10px);
+}
+
+.image-option:hover .option-image {
+    transform: scale(1.1);
+}
+
+/* Animación de aparición */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.image-grid {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Efecto de onda al hacer hover */
+.image-option::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle, rgba(67, 97, 238, 0.3) 0%, rgba(67, 97, 238, 0) 70%);
+    opacity: 0;
+    transition: opacity 0.5s ease;
+}
+
+.image-option:hover::after {
+    opacity: 1;
+}
+
+/* Efecto de brillo */
+.option-image {
+    filter: brightness(0.9);
+    transition: filter 0.3s ease;
+}
+
+.image-option:hover .option-image {
+    filter: brightness(1);
+}

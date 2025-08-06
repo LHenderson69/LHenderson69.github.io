@@ -1,0 +1,159 @@
+/* Fuente base */
+body {
+    background-color: #121212; /* Fondo principal */
+    color: #F1FAEE;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+/* Títulos */
+h1, h2, h3 {
+    font-family: 'Montserrat', sans-serif;
+    color: #F1FAEE;
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Header */
+header {
+    background-color: #1B4332;
+    padding: 3vh 5vw;
+    text-align: center;
+}
+
+header h1 {
+    color: #F1FAEE;
+    font-size: 3.5vw;
+    margin: 1vh 0 0 0;
+}
+
+/* Navegación */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2vh 0;
+    display: flex;
+    justify-content: center;
+    gap: 2vw;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    color: #F1FAEE;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 1vh 1.5vw;
+    border-radius: 0.8vw;
+    transition: background-color 0.3s;
+    font-size: 1em;
+}
+
+nav ul li a:hover {
+    background-color: #2D6A4F;
+}
+
+/* Contenido principal */
+main {
+    padding: 6vh 5vw;
+    max-width: 90vw;
+    margin: 0 auto;
+}
+
+/* Secciones principales */
+.content_container > div {
+    background-color: #1B4332;
+    padding: 3vh 4vw;
+    border-radius: 1.5vw;
+    margin-bottom: 5vh;
+    box-shadow: 0 0.5vh 1vh rgba(0, 0, 0, 0.3);
+}
+
+/* Proyectos */
+.contenedor_proyectos {
+    display: grid;
+    gap: 3vh;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.contenedor_proyectos div {
+    background-color: #2D6A4F;
+    padding: 2vh 2vw;
+    border-radius: 1vw;
+    color: #F1FAEE;
+    box-shadow: 0 0.5vh 1vh rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.contenedor_proyectos img {
+    width: 12vw;           /* Tamaño relativo al ancho de la pantalla */
+    max-width: 150px;      /* Tamaño máximo para pantallas grandes */
+    height: 12vw;          /* Igual altura para que sea cuadrada */
+    max-height: 150px;     /* Tamaño máximo en altura */
+    border-radius: 50%;    /* Hace la imagen circular */
+    object-fit: cover;     /* Recorta para que no se deforme */
+    display: block;
+    margin: 1vh auto;      /* Centrado y un poco de margen vertical */
+    box-shadow: 0 0 8px rgba(27, 67, 50, 0.7); /* Sombra sutil verde */
+    border: 2px solid #95D5B2; /* Borde verde claro */
+}
+
+.contenedor_proyectos h3 {
+    color: #95D5B2;
+    font-size: 1.4em;
+}
+
+.contenedor_proyectos a {
+    display: inline-block;
+    margin-top: 2vh;
+    color: #F1FAEE;
+    background-color: #1B4332;
+    padding: 1vh 2vw;
+    border-radius: 0.7vw;
+    text-decoration: none;
+    transition: background-color 0.3s;
+    font-weight: bold;
+}
+
+.contenedor_proyectos a:hover {
+    background-color: #95D5B2;
+    color: #121212;
+}
+
+/* Footer */
+footer {
+    background-color: #2D6A4F;
+    color: #F1FAEE;
+    padding: 4vh 3vw;
+    text-align: center;
+}
+
+footer a {
+    color: #F1FAEE;
+    text-decoration: underline;
+}
+
+footer a:hover {
+    color: #95D5B2;
+}
+
+/* Responsive extra */
+@media (max-width: 600px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .contenedor_proyectos {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 5vw;
+    }
+}
