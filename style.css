@@ -91,16 +91,16 @@ main {
 }
 
 .contenedor_proyectos img {
-    width: 12vw;           /* Tamaño relativo al ancho de la pantalla */
-    max-width: 150px;      /* Tamaño máximo para pantallas grandes */
-    height: 12vw;          /* Igual altura para que sea cuadrada */
-    max-height: 150px;     /* Tamaño máximo en altura */
-    border-radius: 50%;    /* Hace la imagen circular */
-    object-fit: cover;     /* Recorta para que no se deforme */
+    width: 12vw;
+    max-width: 150px;
+    height: 12vw;
+    max-height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
     display: block;
-    margin: 1vh auto;      /* Centrado y un poco de margen vertical */
-    box-shadow: 0 0 8px rgba(27, 67, 50, 0.7); /* Sombra sutil verde */
-    border: 2px solid #95D5B2; /* Borde verde claro */
+    margin: 1vh auto;
+    box-shadow: 0 0 8px rgba(27, 67, 50, 0.7);
+    border: 2px solid #95D5B2;
 }
 
 .contenedor_proyectos h3 {
